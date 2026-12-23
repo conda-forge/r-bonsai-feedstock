@@ -3,7 +3,7 @@
 
 package:
   name: r-bonsai
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6bc2ed940b310264baaf1cbaf188019e4f8ed143bdd4c27d641f8b54df0c4ab0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
